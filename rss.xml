@@ -6,9 +6,16 @@
   <description>거제 학교별 내신·과목별 화상과외 학습 전략</description>
   <language>ko-kr</language>
   <atom:link href="https://geoje.slovrest.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 09:00:00 +0900</lastBuildDate>
 
   <!-- RSS_ITEMS_START -->
+  <item>
+    <title>옥포중학교 학부모님이 묻는 글을 쓰면 문장이 길게 이어지고 앞뒤가 안 맞는 아이</title>
+    <link>https://geoje.slovrest.com/blog/geoje-okpo-ms-munjang-gilgo-hoeung-an-matneun.html</link>
+    <guid>https://geoje.slovrest.com/blog/geoje-okpo-ms-munjang-gilgo-hoeung-an-matneun.html</guid>
+    <description>글을 쓰면 한 문장이 몇 줄씩 이어지고, 읽어 보면 앞과 뒤가 맞지 않는 중학생이 많아요. 옥포중학교 학생처럼 문장이 길어지는 아이가 문장을 나누고 주어와 서술어를 맞추는 방법을 정리했어요.</description>
+    <pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
+  </item>
   <item>
     <title>거제중앙고등학교 학부모님이 묻는 수학 문제, 오래 고민할까요 해설을 바로 볼까요</title>
     <link>https://geoje.slovrest.com/blog/geoje-jungang-hs-suhak-gomin-vs-haeseol.html</link>
